@@ -43,9 +43,9 @@
           "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "결정을 앞뒀을 때"
         ],
-        "situationAnswer": "관계가 힘들 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "하루 천 원씩이라도 모으면 ____처럼 제법 큰돈이 됩니다.",
         "fillInChoices": [
           "적소성대",
@@ -298,10 +298,10 @@
         "situationChoices": [
           "관계가 힘들 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "위로가 필요할 때",
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "관계가 힘들 때",
+        "situationAnswer": "위로가 필요할 때",
         "fillInSentence": "추위에 눈까지 겹친 출근길은 그야말로 ____였습니다.",
         "fillInChoices": [
           "설상가상",
@@ -454,11 +454,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
+          "결정을 앞뒀을 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "관계가 힘들 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "국내 기름값은 내렸지만 국제유가가 오르는 모습을 보니 ____라는 말이 떠올랐습니다.",
         "fillInChoices": [
           "일엽지추",
@@ -495,7 +495,10 @@
         "people",
         "decide"
       ],
-      "categories": null,
+      "categories": [
+        "home",
+        "work"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -542,7 +545,10 @@
         "giveup",
         "comfort"
       ],
-      "categories": null,
+      "categories": [
+        "home",
+        "comfort"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -589,7 +595,10 @@
         "people",
         "comfort"
       ],
-      "categories": null,
+      "categories": [
+        "home",
+        "comfort"
+      ],
       "applicationExample": {
         "domain": "가정·관계",
         "scene": "오래 함께한 사람에게 고마울 때",
@@ -642,7 +651,11 @@
         "giveup",
         "comfort"
       ],
-      "categories": null,
+      "categories": [
+        "hobby",
+        "comfort",
+        "work"
+      ],
       "applicationExample": {
         "domain": "취미생활",
         "scene": "대회·경기에서 졌을 때",
@@ -695,7 +708,10 @@
         "people",
         "decide"
       ],
-      "categories": null,
+      "categories": [
+        "work",
+        "home"
+      ],
       "applicationExample": {
         "domain": "가정·관계",
         "scene": "관계 회복에 정성이 필요할 때",
@@ -748,7 +764,10 @@
         "people",
         "stuck"
       ],
-      "categories": null,
+      "categories": [
+        "work",
+        "school"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -809,12 +828,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
+          "결정을 앞뒀을 때",
           "관계가 힘들 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "어부지리",
@@ -845,7 +864,10 @@
         "decide",
         "people"
       ],
-      "categories": null,
+      "categories": [
+        "work",
+        "school"
+      ],
       "applicationExample": {
         "domain": "회사생활",
         "scene": "회의에서 의견이 부딪힐 때",
@@ -912,12 +934,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "관계가 힘들 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "백문이불여일견",
@@ -961,12 +983,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
+          "결정을 앞뒀을 때",
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "백절불굴",
@@ -1011,12 +1033,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
+          "결정을 앞뒀을 때",
           "관계가 힘들 때",
-          "포기하고 싶을 때",
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "사면초가",
@@ -1060,12 +1082,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
-          "포기하고 싶을 때",
           "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "불안하고 조급할 때",
+          "결정을 앞뒀을 때",
+          "관계가 힘들 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "고진감래",
@@ -1096,7 +1118,11 @@
         "anxious",
         "comfort"
       ],
-      "categories": null,
+      "categories": [
+        "hobby",
+        "home",
+        "comfort"
+      ],
       "applicationExample": {
         "domain": "취미생활",
         "scene": "장비 욕심이 커질 때",
@@ -1163,11 +1189,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
+          "불안하고 조급할 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "불안하고 조급할 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "고진감래",
@@ -1212,12 +1238,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
+          "위로가 필요할 때",
           "관계가 힘들 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "위로가 필요할 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "순망치한",
@@ -1248,7 +1274,10 @@
         "comfort",
         "people"
       ],
-      "categories": null,
+      "categories": [
+        "home",
+        "comfort"
+      ],
       "applicationExample": {
         "domain": "가정·관계",
         "scene": "부모님께 연락을 미뤘을 때",
@@ -1313,12 +1342,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "관계가 힘들 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "개과천선",
@@ -1364,11 +1393,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
+          "위로가 필요할 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "위로가 필요할 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "일취월장",
@@ -1399,7 +1428,11 @@
         "anxious",
         "decide"
       ],
-      "categories": null,
+      "categories": [
+        "work",
+        "school",
+        "home"
+      ],
       "applicationExample": {
         "domain": "학교생활",
         "scene": "시험 준비가 불안할 때",
@@ -1515,12 +1548,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "관계가 힘들 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "오십보백보",
@@ -1551,7 +1584,10 @@
         "decide",
         "people"
       ],
-      "categories": null,
+      "categories": [
+        "work",
+        "home"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -1610,12 +1646,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
+          "결정을 앞뒀을 때",
           "관계가 힘들 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "전화위복",
@@ -1659,12 +1695,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "불안하고 조급할 때",
+          "관계가 힘들 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "호가호위",
@@ -1708,12 +1744,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "관계가 힘들 때",
+          "결정을 앞뒀을 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "일취월장",
@@ -1744,7 +1780,10 @@
         "decide",
         "giveup"
       ],
-      "categories": null,
+      "categories": [
+        "work",
+        "hobby"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -1809,7 +1848,7 @@
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "지록위마",
@@ -1854,12 +1893,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "결정을 앞뒀을 때",
+          "관계가 힘들 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "수적천석",
@@ -1903,12 +1942,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "관계가 힘들 때",
+          "결정을 앞뒀을 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "노마지지",
@@ -1988,7 +2027,10 @@
         "decide",
         "stuck"
       ],
-      "categories": null,
+      "categories": [
+        "school",
+        "hobby"
+      ],
       "applicationExample": {
         "domain": "취미생활",
         "scene": "옛 작품을 다시 다듬을 때",
@@ -2057,11 +2099,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
-          "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "불안하고 조급할 때",
+          "결정을 앞뒀을 때",
+          "포기하고 싶을 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "일취월장",
@@ -2108,11 +2150,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
-          "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "불안하고 조급할 때",
+          "결정을 앞뒀을 때",
+          "포기하고 싶을 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "관포지교",
@@ -2159,11 +2201,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
-          "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "포기하고 싶을 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "백절불굴",
@@ -2210,11 +2252,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
-          "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "포기하고 싶을 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "연목구어",
@@ -2261,11 +2303,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
-          "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "포기하고 싶을 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "백문이불여일견",
@@ -2314,7 +2356,7 @@
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "수적천석",
@@ -2363,7 +2405,7 @@
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "관포지교",
@@ -2393,7 +2435,11 @@
       "situationTags": [
         "giveup"
       ],
-      "categories": null,
+      "categories": [
+        "hobby",
+        "comfort",
+        "school"
+      ],
       "applicationExample": {
         "domain": "취미생활",
         "scene": "실력이 제자리인 것 같을 때",
@@ -2446,7 +2492,12 @@
         "giveup",
         "comfort"
       ],
-      "categories": null,
+      "categories": [
+        "school",
+        "hobby",
+        "comfort",
+        "work"
+      ],
       "applicationExample": {
         "domain": "학교생활",
         "scene": "시험 성적이 떨어졌을 때",
@@ -2499,7 +2550,10 @@
         "giveup",
         "stuck"
       ],
-      "categories": null,
+      "categories": [
+        "school",
+        "hobby"
+      ],
       "applicationExample": {
         "domain": "학교생활",
         "scene": "공부가 지루해 포기하고 싶을 때",
@@ -2566,12 +2620,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
+          "결정을 앞뒀을 때",
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "백아절현",
@@ -2616,12 +2670,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
+          "결정을 앞뒀을 때",
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "노마지지",
@@ -2666,12 +2720,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
+          "결정을 앞뒀을 때",
           "관계가 힘들 때",
-          "포기하고 싶을 때",
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "청출어람",
@@ -2716,12 +2770,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "불안하고 조급할 때",
+          "관계가 힘들 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "수적천석",
@@ -2803,7 +2857,10 @@
         "comfort",
         "people"
       ],
-      "categories": null,
+      "categories": [
+        "home",
+        "comfort"
+      ],
       "applicationExample": {
         "domain": "가정·관계",
         "scene": "힘든 친구를 위로할 때",
@@ -2875,7 +2932,7 @@
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "절영지연",
@@ -2919,12 +2976,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "불안하고 조급할 때",
+          "관계가 힘들 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "형설지공",
@@ -2968,12 +3025,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "불안하고 조급할 때",
+          "관계가 힘들 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "배수지진",
@@ -3018,12 +3075,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "위로가 필요할 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "위로가 필요할 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "조삼모사",
@@ -3055,7 +3112,11 @@
         "giveup",
         "comfort"
       ],
-      "categories": null,
+      "categories": [
+        "school",
+        "work",
+        "comfort"
+      ],
       "applicationExample": {
         "domain": "회사생활",
         "scene": "성과가 늦게 인정받을 때",
@@ -3108,7 +3169,10 @@
         "people",
         "decide"
       ],
-      "categories": null,
+      "categories": [
+        "work",
+        "home"
+      ],
       "applicationExample": {
         "domain": "회사생활",
         "scene": "부서 간 경쟁이 과열될 때",
@@ -3161,7 +3225,11 @@
         "decide",
         "stuck"
       ],
-      "categories": null,
+      "categories": [
+        "school",
+        "work",
+        "hobby"
+      ],
       "applicationExample": {
         "domain": "학교생활",
         "scene": "과제·발표 마무리가 남았을 때",
@@ -3227,12 +3295,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "관계가 힘들 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "오월동주",
@@ -3313,7 +3381,9 @@
         "stuck",
         "anxious"
       ],
-      "categories": null,
+      "categories": [
+        "work"
+      ],
       "applicationExample": {
         "domain": "회사생활",
         "scene": "업무 실수를 수습해야 할 때",
@@ -3380,12 +3450,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "불안하고 조급할 때",
+          "관계가 힘들 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "금의환향",
@@ -3432,10 +3502,10 @@
         "situationChoices": [
           "관계가 힘들 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "불안하고 조급할 때",
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "불안하고 조급할 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "사면초가",
@@ -3482,10 +3552,10 @@
         "situationChoices": [
           "관계가 힘들 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "불안하고 조급할 때",
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "불안하고 조급할 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "지록위마",
@@ -3533,7 +3603,7 @@
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "노마지지",
@@ -3578,12 +3648,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
+          "관계가 힘들 때",
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "과유불급",
@@ -3614,7 +3684,10 @@
         "decide",
         "people"
       ],
-      "categories": null,
+      "categories": [
+        "home",
+        "school"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -3676,11 +3749,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
-          "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "포기하고 싶을 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "우공이산",
@@ -3774,12 +3847,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
+          "결정을 앞뒀을 때",
           "관계가 힘들 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "수적천석",
@@ -3810,7 +3883,10 @@
         "stuck",
         "anxious"
       ],
-      "categories": null,
+      "categories": [
+        "comfort",
+        "work"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -3872,11 +3948,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
-          "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "위로가 필요할 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "위로가 필요할 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "절영지연",
@@ -3921,12 +3997,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
-          "관계가 힘들 때",
           "포기하고 싶을 때",
+          "관계가 힘들 때",
           "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "관계가 힘들 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "오십보백보",
@@ -3970,12 +4046,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
+          "결정을 앞뒀을 때",
           "관계가 힘들 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "형설지공",
@@ -4005,7 +4081,11 @@
       "situationTags": [
         "comfort"
       ],
-      "categories": [],
+      "categories": [
+        "hobby",
+        "home",
+        "comfort"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -4019,9 +4099,9 @@
           "관계가 힘들 때",
           "포기하고 싶을 때",
           "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "위로가 필요할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "위로가 필요할 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "토사구팽",
@@ -4051,7 +4131,11 @@
       "situationTags": [
         "comfort"
       ],
-      "categories": [],
+      "categories": [
+        "home",
+        "work",
+        "comfort"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -4064,10 +4148,10 @@
         "situationChoices": [
           "관계가 힘들 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "위로가 필요할 때",
+          "일이 안 풀릴 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "위로가 필요할 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "백아절현",
@@ -4098,7 +4182,11 @@
         "people",
         "comfort"
       ],
-      "categories": null,
+      "categories": [
+        "work",
+        "home",
+        "comfort"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -4159,12 +4247,12 @@
         ],
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
+          "결정을 앞뒀을 때",
           "관계가 힘들 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "결정을 앞뒀을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "모순",
@@ -4195,7 +4283,10 @@
         "anxious",
         "comfort"
       ],
-      "categories": null,
+      "categories": [
+        "home",
+        "comfort"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -4256,11 +4347,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
-          "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "포기하고 싶을 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "순망치한",
@@ -4305,11 +4396,11 @@
         "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
         "situationChoices": [
           "관계가 힘들 때",
-          "포기하고 싶을 때",
           "일이 안 풀릴 때",
+          "포기하고 싶을 때",
           "불안하고 조급할 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "결초보은",
@@ -4340,7 +4431,10 @@
         "giveup",
         "stuck"
       ],
-      "categories": null,
+      "categories": [
+        "hobby",
+        "work"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
@@ -4353,10 +4447,10 @@
         "situationChoices": [
           "관계가 힘들 때",
           "포기하고 싶을 때",
-          "일이 안 풀릴 때",
-          "불안하고 조급할 때"
+          "불안하고 조급할 때",
+          "결정을 앞뒀을 때"
         ],
-        "situationAnswer": "일이 안 풀릴 때",
+        "situationAnswer": "포기하고 싶을 때",
         "fillInSentence": "이럴 때 딱 맞는 말이 ____입니다.",
         "fillInChoices": [
           "백절불굴",
@@ -4387,7 +4481,10 @@
         "giveup",
         "stuck"
       ],
-      "categories": null,
+      "categories": [
+        "hobby",
+        "work"
+      ],
       "applicationExample": null,
       "quiz": {
         "meaningChoices": [
