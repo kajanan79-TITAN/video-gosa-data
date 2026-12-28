@@ -1,16 +1,72 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T23:38:09+00:00",
+  "updatedAt": "2026-12-28T22:32:43+00:00",
   "channel": "@비오는날배추전",
   "dailyNews": {
-    "newsDate": "2026-12-28",
-    "newsHeadline": "호떡값만 오른 줄 알았더니, 핫도그는 17.9% 올랐다",
-    "newsSummary": "한국소비자원 참가격 12월 4일 조사에서 미니 꿀호떡은 평균 4,630원으로 1년 전보다 11.6%, 핫도그는 10,422원으로 올해 1월보다 17.9% 올랐습니다. 호박고구마도 100g에 849원으로 6.1% 비싸졌습니다.",
-    "newsSource": "연합뉴스 · 한국소비자원 참가격",
-    "newsIdiom": "적소성대",
-    "newsIdiomReason": "하나하나는 작은 인상이어도 장바구니마다 쌓이면 체감 부담이 커집니다. 반대로 조금씩 아낀 돈도 쌓이면 든든해집니다."
+    "newsDate": "2026-12-29",
+    "newsHeadline": "새해 세금, 좋아지는 것만 있는 줄 알았더니 줄어드는 혜택도",
+    "newsSummary": "대중교통 40% 우대 공제 폐지, 월세 세액공제 대상 한도 연 1,000만 원에서 1,400만 원으로 확대. 새 기준은 2028년 초 연말정산부터 적용.",
+    "newsSource": "서울신문",
+    "newsIdiom": "일득일실",
+    "newsIdiomReason": "교통비 혜택은 줄고 월세 혜택은 늘어나는 개편입니다."
   },
   "episodes": [
+    {
+      "episode": 104,
+      "part": null,
+      "label": "뉴스로 보는 고사 4편",
+      "series": "news",
+      "newsSeq": 4,
+      "idiom": "일득일실",
+      "hanja": "一得一失",
+      "meaning": "하나를 얻으면 하나를 잃음",
+      "story": null,
+      "dadLine": "얻는 쪽과 잃는 쪽을 같이 봐야 해.",
+      "situationTags": [
+        "decide",
+        "comfort"
+      ],
+      "categories": [
+        "home",
+        "work"
+      ],
+      "applicationExample": null,
+      "quiz": {
+        "meaningChoices": [
+          "하나를 얻으면 하나를 잃음",
+          "서로 다른 생각을 품고 함께 있음",
+          "지나친 것은 모자란 것과 같음",
+          "작은 신호로 큰 변화를 읽음"
+        ],
+        "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
+        "situationChoices": [
+          "관계가 힘들 때",
+          "포기하고 싶을 때",
+          "일이 안 풀릴 때",
+          "결정을 앞뒀을 때"
+        ],
+        "situationAnswer": "결정을 앞뒀을 때",
+        "fillInSentence": "교통비 혜택은 줄고 월세 혜택은 늘어나는 개편은 ____입니다.",
+        "fillInChoices": [
+          "일득일실",
+          "동상이몽",
+          "과유불급",
+          "일엽지추"
+        ]
+      },
+      "shorts": {
+        "videoId": "kOp299hh5ws",
+        "url": "https://youtube.com/shorts/kOp299hh5ws"
+      },
+      "publishedAt": "2026-12-29T07:00:00+09:00",
+      "publishedSlot": null,
+      "newsDate": "2026-12-29",
+      "newsHeadline": "새해 세금, 좋아지는 것만 있는 줄 알았더니 줄어드는 혜택도",
+      "newsSummary": "대중교통 40% 우대 공제 폐지, 월세 세액공제 대상 한도 연 1,000만 원에서 1,400만 원으로 확대. 새 기준은 2028년 초 연말정산부터 적용.",
+      "newsSource": "서울신문",
+      "newsIdiom": "일득일실",
+      "newsIdiomReason": "교통비 혜택은 줄고 월세 혜택은 늘어나는 개편입니다."
+    },
     {
       "episode": 103,
       "part": null,
