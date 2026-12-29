@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T22:32:43+00:00",
+  "updatedAt": "2026-12-29T21:43:00+00:00",
   "channel": "@비오는날배추전",
   "dailyNews": {
-    "newsDate": "2026-12-29",
-    "newsHeadline": "새해 세금, 좋아지는 것만 있는 줄 알았더니 줄어드는 혜택도",
-    "newsSummary": "대중교통 40% 우대 공제 폐지, 월세 세액공제 대상 한도 연 1,000만 원에서 1,400만 원으로 확대. 새 기준은 2028년 초 연말정산부터 적용.",
-    "newsSource": "서울신문",
-    "newsIdiom": "일득일실",
-    "newsIdiomReason": "교통비 혜택은 줄고 월세 혜택은 늘어나는 개편입니다."
+    "newsDate": "2026-12-30",
+    "newsHeadline": "월급이 올랐는데도 통장은 그대로인 이유",
+    "newsSummary": "소득세 하위 두 구간 상한 약 6~7% 상향과 2년마다 물가 반영, 식대 비과세 월 20만 원에서 25만 원으로 확대 추진. 법률 개정을 거쳐 내년 소득부터 적용 추진.",
+    "newsSource": "대한민국 정책브리핑",
+    "newsIdiom": "유명무실",
+    "newsIdiomReason": "월급이 올라도 세금 기준이 물가를 못 따라가면 실속이 없습니다."
   },
-  "episodes": [
+  "episodes": [{"episode": 105, "part": null, "label": "뉴스로 보는 고사 5편", "series": "news", "newsSeq": 5, "idiom": "유명무실", "hanja": "有名無實", "meaning": "이름만 있고 실속이 없음", "story": null, "dadLine": "이름보다 실속이 통장에 남아야 해.", "situationTags": ["decide", "comfort"], "categories": ["home", "work"], "applicationExample": null, "quiz": {"meaningChoices": ["이름만 있고 실속이 없음", "서로 다른 생각을 품고 함께 있음", "지나친 것은 모자란 것과 같음", "작은 신호로 큰 변화를 읽음"], "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?", "situationChoices": ["관계가 힘들 때", "포기하고 싶을 때", "일이 안 풀릴 때", "결정을 앞뒀을 때"], "situationAnswer": "일이 안 풀릴 때", "fillInSentence": "월급은 올랐는데 세금 기준이 물가를 못 따라가 실속이 없는 상황은 ____입니다.", "fillInChoices": ["유명무실", "동상이몽", "과유불급", "일엽지추"]}, "shorts": {"videoId": "f34g2qAMel0", "url": "https://youtube.com/shorts/f34g2qAMel0"}, "publishedAt": "2026-12-30T06:42:00+09:00", "publishedSlot": null, "newsDate": "2026-12-30", "newsHeadline": "월급이 올랐는데도 통장은 그대로인 이유", "newsSummary": "소득세 하위 두 구간 상한 약 6~7% 상향과 2년마다 물가 반영, 식대 비과세 월 20만 원에서 25만 원으로 확대 추진. 법률 개정을 거쳐 내년 소득부터 적용 추진.", "newsSource": "대한민국 정책브리핑", "newsIdiom": "유명무실", "newsIdiomReason": "월급이 올라도 세금 기준이 물가를 못 따라가면 실속이 없습니다."},
     {
       "episode": 104,
       "part": null,
