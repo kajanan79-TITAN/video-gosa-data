@@ -1,16 +1,128 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T21:43:00+00:00",
+  "updatedAt": "2026-12-30T20:48:00+00:00",
   "channel": "@비오는날배추전",
   "dailyNews": {
-    "newsDate": "2026-12-30",
-    "newsHeadline": "월급이 올랐는데도 통장은 그대로인 이유",
-    "newsSummary": "소득세 하위 두 구간 상한 약 6~7% 상향과 2년마다 물가 반영, 식대 비과세 월 20만 원에서 25만 원으로 확대 추진. 법률 개정을 거쳐 내년 소득부터 적용 추진.",
-    "newsSource": "대한민국 정책브리핑",
-    "newsIdiom": "유명무실",
-    "newsIdiomReason": "월급이 올라도 세금 기준이 물가를 못 따라가면 실속이 없습니다."
+    "newsDate": "2026-12-31",
+    "newsHeadline": "혼자서는 안 되던 말이 단체로는 통하게 됐습니다",
+    "newsSummary": "점주단체 등록제와 가맹본부 협의 의무 시행. 같은 브랜드 점주 10% 이상 또는 규모별 기준 충족 시 단체 등록 가능, 50명 미만 브랜드는 5명 이상. 본사는 원칙적으로 14일 안에 협의를 시작해 두 차례 이상 논의해야 하며, 협의가 합의를 보장하지는 않음.",
+    "newsSource": "공정거래위원회 · 연합뉴스",
+    "newsIdiom": "동심협력",
+    "newsIdiomReason": "혼자서는 꺼내기 어려웠던 이야기도 여럿이 함께라면 무게가 달라집니다."
   },
-  "episodes": [{"episode": 105, "part": null, "label": "뉴스로 보는 고사 5편", "series": "news", "newsSeq": 5, "idiom": "유명무실", "hanja": "有名無實", "meaning": "이름만 있고 실속이 없음", "story": null, "dadLine": "이름보다 실속이 통장에 남아야 해.", "situationTags": ["decide", "comfort"], "categories": ["home", "work"], "applicationExample": null, "quiz": {"meaningChoices": ["이름만 있고 실속이 없음", "서로 다른 생각을 품고 함께 있음", "지나친 것은 모자란 것과 같음", "작은 신호로 큰 변화를 읽음"], "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?", "situationChoices": ["관계가 힘들 때", "포기하고 싶을 때", "일이 안 풀릴 때", "결정을 앞뒀을 때"], "situationAnswer": "일이 안 풀릴 때", "fillInSentence": "월급은 올랐는데 세금 기준이 물가를 못 따라가 실속이 없는 상황은 ____입니다.", "fillInChoices": ["유명무실", "동상이몽", "과유불급", "일엽지추"]}, "shorts": {"videoId": "f34g2qAMel0", "url": "https://youtube.com/shorts/f34g2qAMel0"}, "publishedAt": "2026-12-30T06:42:00+09:00", "publishedSlot": null, "newsDate": "2026-12-30", "newsHeadline": "월급이 올랐는데도 통장은 그대로인 이유", "newsSummary": "소득세 하위 두 구간 상한 약 6~7% 상향과 2년마다 물가 반영, 식대 비과세 월 20만 원에서 25만 원으로 확대 추진. 법률 개정을 거쳐 내년 소득부터 적용 추진.", "newsSource": "대한민국 정책브리핑", "newsIdiom": "유명무실", "newsIdiomReason": "월급이 올라도 세금 기준이 물가를 못 따라가면 실속이 없습니다."},
+  "episodes": [
+    {
+      "episode": 106,
+      "part": null,
+      "label": "뉴스로 보는 고사 6편",
+      "series": "news",
+      "newsSeq": 6,
+      "idiom": "동심협력",
+      "hanja": "同心協力",
+      "meaning": "마음을 모아 함께 힘을 씀",
+      "story": null,
+      "dadLine": "여럿이 함께라면 무게가 달라져.",
+      "situationTags": [
+        "decide",
+        "comfort"
+      ],
+      "categories": [
+        "home",
+        "work"
+      ],
+      "applicationExample": null,
+      "quiz": {
+        "meaningChoices": [
+          "마음을 모아 함께 힘을 씀",
+          "서로 다른 생각을 품고 함께 있음",
+          "지나친 것은 모자란 것과 같음",
+          "작은 신호로 큰 변화를 읽음"
+        ],
+        "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
+        "situationChoices": [
+          "관계가 힘들 때",
+          "포기하고 싶을 때",
+          "일이 안 풀릴 때",
+          "결정을 앞뒀을 때"
+        ],
+        "situationAnswer": "일이 안 풀릴 때",
+        "fillInSentence": "점주들이 뜻을 모아 단체로 협의에 나서는 모습은 ____입니다.",
+        "fillInChoices": [
+          "동심협력",
+          "동상이몽",
+          "과유불급",
+          "일엽지추"
+        ]
+      },
+      "shorts": {
+        "videoId": "Khn-BSed3hE",
+        "url": "https://youtube.com/shorts/Khn-BSed3hE"
+      },
+      "publishedAt": "2026-12-31T05:48:00+09:00",
+      "publishedSlot": null,
+      "newsDate": "2026-12-31",
+      "newsHeadline": "혼자서는 안 되던 말이 단체로는 통하게 됐습니다",
+      "newsSummary": "점주단체 등록제와 가맹본부 협의 의무 시행. 같은 브랜드 점주 10% 이상 또는 규모별 기준 충족 시 단체 등록 가능, 50명 미만 브랜드는 5명 이상. 본사는 원칙적으로 14일 안에 협의를 시작해 두 차례 이상 논의해야 하며, 협의가 합의를 보장하지는 않음.",
+      "newsSource": "공정거래위원회 · 연합뉴스",
+      "newsIdiom": "동심협력",
+      "newsIdiomReason": "혼자서는 꺼내기 어려웠던 이야기도 여럿이 함께라면 무게가 달라집니다."
+    },
+    {
+      "episode": 105,
+      "part": null,
+      "label": "뉴스로 보는 고사 5편",
+      "series": "news",
+      "newsSeq": 5,
+      "idiom": "유명무실",
+      "hanja": "有名無實",
+      "meaning": "이름만 있고 실속이 없음",
+      "story": null,
+      "dadLine": "이름보다 실속이 통장에 남아야 해.",
+      "situationTags": [
+        "decide",
+        "comfort"
+      ],
+      "categories": [
+        "home",
+        "work"
+      ],
+      "applicationExample": null,
+      "quiz": {
+        "meaningChoices": [
+          "이름만 있고 실속이 없음",
+          "서로 다른 생각을 품고 함께 있음",
+          "지나친 것은 모자란 것과 같음",
+          "작은 신호로 큰 변화를 읽음"
+        ],
+        "situationQuestion": "어떤 상황에 쓰면 가장 좋을까요?",
+        "situationChoices": [
+          "관계가 힘들 때",
+          "포기하고 싶을 때",
+          "일이 안 풀릴 때",
+          "결정을 앞뒀을 때"
+        ],
+        "situationAnswer": "일이 안 풀릴 때",
+        "fillInSentence": "월급은 올랐는데 세금 기준이 물가를 못 따라가 실속이 없는 상황은 ____입니다.",
+        "fillInChoices": [
+          "유명무실",
+          "동상이몽",
+          "과유불급",
+          "일엽지추"
+        ]
+      },
+      "shorts": {
+        "videoId": "f34g2qAMel0",
+        "url": "https://youtube.com/shorts/f34g2qAMel0"
+      },
+      "publishedAt": "2026-12-30T06:42:00+09:00",
+      "publishedSlot": null,
+      "newsDate": "2026-12-30",
+      "newsHeadline": "월급이 올랐는데도 통장은 그대로인 이유",
+      "newsSummary": "소득세 하위 두 구간 상한 약 6~7% 상향과 2년마다 물가 반영, 식대 비과세 월 20만 원에서 25만 원으로 확대 추진. 법률 개정을 거쳐 내년 소득부터 적용 추진.",
+      "newsSource": "대한민국 정책브리핑",
+      "newsIdiom": "유명무실",
+      "newsIdiomReason": "월급이 올라도 세금 기준이 물가를 못 따라가면 실속이 없습니다."
+    },
     {
       "episode": 104,
       "part": null,
